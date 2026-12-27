@@ -1,0 +1,8 @@
+{
+  "name": "ASRAFUL DELTARIVER",
+  "description": "Independent crypto order-flow trading analytics platform featuring real-time footprint charts, volume profile, cumulative volume delta, liquidity heatmaps, and multi-agent SHORT signal analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
